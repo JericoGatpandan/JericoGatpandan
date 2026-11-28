@@ -16,7 +16,7 @@
 
 - 🔭 I'm currently working on:
   - **[ASAC - Automated System of Agriculture Cooperatives](https://asac.dabaforge.com)**
-  - **[S.T.R.E.A.M - AI-Forecasting System](https://stream-ai-forecasting-system.vercel.app/)**
+  - **[S.T.R.E.A.M - AI-Forecasting System](https://stream-ai-forecasting-system-otk4pgd72.vercel.app)**
   - **[ServiceBai](https://servicebai.com)** — Lead Developer, handling backend development, issue management, and frontend & backend integration
   - **[DabaForge](https://dabaforge.com)** — Co-Founder & Lead Software Engineer
 
