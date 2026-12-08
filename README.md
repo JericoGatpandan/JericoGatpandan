@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-- 🌐 Check out my **[Portfolio Website](https://jerico-portfolio-chi.vercel.app/)** to see my projects, expertise, and chat with my AI assistant.
+- 🌐 Check out my **[Portfolio Website](https://jericogatpandan.netlify.app/)** to see my projects, expertise, and chat with my AI assistant.
 
 - 🔭 I'm currently working on:
   - **[DabaForge](https://dabaforge.com)**: Co-Founder & Lead Engineer. Building MainStruc, a multi-tenant SaaS for construction and engineering firms, plus custom systems for local businesses.
