@@ -16,8 +16,8 @@
 
 - 🔭 I'm currently working on:
   - **[DabaForge](https://dabaforge.com)**: Co-Founder & Lead Engineer. Building MainStruc, a multi-tenant SaaS for construction and engineering firms, plus custom systems for local businesses.
-  - **[ASAC: Automated System of Agriculture Cooperatives](https://asac.dabaforge.com)**: cooperative management system for FACCS (22 cooperatives, ~10,000 farmer-members in Camarines Sur). Pilot starts January 2027.
-  - **[DabaMoto Inventory](https://ims.dabaforge.com)**: inventory and sales system for a motorshop, running on Cloudflare Workers + D1.
+  - **[ASAC: Automated System of Agriculture Cooperatives](https://dabaforge.com/projects/asac)**: cooperative management system for FACCS (22 cooperatives, ~10,000 farmer-members in Camarines Sur). Pilot starts January 2027.
+  - **[DabaMoto Inventory](https://dabaforge.com/projects/dabamoto)**: inventory and sales system for a motorshop, running on Cloudflare Workers + D1.
   - **[S.T.R.E.A.M: AI Flood Forecasting](https://stream-ai-forecasting-system-otk4pgd72.vercel.app)**: physics-informed neural surrogate for flood forecasting.
 
 - 💼 Previously: **Lead Software Developer Intern @ [ServiceBai](https://servicebai.com)** (backend, issue management, frontend & backend integration).
